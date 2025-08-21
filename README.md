@@ -40,7 +40,6 @@ DB_PORT=3306
 DB_NAME=isp_app
 DB_USER=root
 DB_PASSWORD=your_mysql_password
-JWT_SECRET=your_jwt_secret_key_here
 NODE_ENV=development
 ```
 4. Set up the database
